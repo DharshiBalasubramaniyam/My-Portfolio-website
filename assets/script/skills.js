@@ -46,23 +46,18 @@ const skills = [
     },
     {
         "id": 7,
-        "name": "React Js",
+        "name": "React.js",
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
     },
     {
         "id": 8,
-        "name": "Node Js",
+        "name": "Node.js",
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
     },
     {
         "id": 16,
-        "name": "Express",
+        "name": "Express.js",
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
-    },
-    {
-        "id": 17,
-        "name": "Firebase",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"
     },
     {
         "id": 9,
@@ -105,9 +100,9 @@ const skills = [
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
     },
     {
-        "id": 21,
-        "name": "AWS",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
+        "id": 24,
+        "name": "Kubernetes",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg"
     },
     {
         "id": 22,
@@ -115,11 +110,10 @@ const skills = [
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg"
     },
     {
-        "id": 24,
-        "name": "Kubernetes",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg"
+        "id": 21,
+        "name": "AWS",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
     }
-    
 ]
 
 const skillsWrapper = document.querySelector(".skill-card-wrapper");
