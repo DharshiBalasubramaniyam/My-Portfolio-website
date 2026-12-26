@@ -10,16 +10,6 @@ const skills = [
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
     },
     {
-        "id": 13,
-        "name": "PHP",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
-    },
-    {
-        "id": 14,
-        "name": "C",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
-    },
-    {
         "id": 4,
         "name": "HTML5",
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
@@ -70,16 +60,6 @@ const skills = [
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
     },
     {
-        "id": 18,
-        "name": "Maven",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg"
-    },
-    {
-        "id": 19,
-        "name": "NPM",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg"
-    },
-    {
         "id": 26,
         "name": "Redux",
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg"
@@ -88,11 +68,6 @@ const skills = [
         "id": 11,
         "name": "Git",
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-    },
-    {
-        "id": 13,
-        "name": "Post Man",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
     },
     {
         "id": 20,
